@@ -1,4 +1,4 @@
-FROM rclone/rclone:v1.75-stable
+FROM rclone/rclone:v1.76-stable
 
 # Copies your code file from your action repository to the filesystem path `/` of the container
 COPY entrypoint.sh /entrypoint.sh
